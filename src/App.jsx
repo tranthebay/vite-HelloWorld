@@ -59,7 +59,7 @@ function App() {
             <use href="/icons.svg#social-icon"></use>
           </svg>
           <h2>Welcome to Web Application</h2>
-          <p>Vite-GitHub.com kết nối cộng đồng</p>
+          <p>Vite-GitHub.com kết nối lập trình viên</p>
           <ul>
             <li>
               <a href="https://github.com/vitejs/vite" target="_blank">
